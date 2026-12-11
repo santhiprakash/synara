@@ -89,7 +89,7 @@ export const UserMessageCollapsibleText = memo(function UserMessageCollapsibleTe
       <div
         id={contentId}
         data-user-message-clamp={clamped ? "true" : "false"}
-        className={cn("min-w-0", collapsed && "overflow-hidden")}
+        className={cn("w-full min-w-0", collapsed && "overflow-hidden")}
         style={
           collapsed
             ? {
